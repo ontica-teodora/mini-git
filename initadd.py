@@ -15,6 +15,7 @@ def init():
         f.write("")
     with open(".minigit/index.json") as f:
         json.dump({},f)
+
     print("Depozit gol creadt in .minigit/")
 
 def add(path):
@@ -37,3 +38,6 @@ def add(path):
         print("Fisierul nu exista si nu e tracked: ", path)
 
     save_index(index)
+
+    print("Depozit gol creadt in .minigit/")
+
